@@ -2,7 +2,7 @@
 
 ### Python Program
 ```python
-app.event('test_event', 1)
+app.emit('test_event', 1)
 ```
 
 ### JavaScript Page
