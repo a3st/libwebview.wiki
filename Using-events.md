@@ -1,6 +1,6 @@
 ## Example
 
-### Python Program
+### Python
 ```python
 app.emit('test_event', 1)
 ```
