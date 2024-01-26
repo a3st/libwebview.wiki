@@ -1,6 +1,6 @@
 ## Example
 
-### Python Program
+### Python
 ```python
 @app.route
 def test_function(arg1):
