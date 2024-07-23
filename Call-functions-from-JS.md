@@ -10,7 +10,7 @@ app.bind(test_function)
 
 ## C++
 ```c++
-app.bind("asyncHelloWorld", []() -> void {
+app.bind("test_function", []() -> void {
     std::cout << "Hello world!" << std::endl;
 });
 ```
