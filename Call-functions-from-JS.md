@@ -15,7 +15,7 @@ app.bind("asyncHelloWorld", []() -> void {
 });
 ```
 
-## JavaScript Page
+## JavaScript
 ```js
 function test_call() {
     webview.invoke('test_function', 1);
